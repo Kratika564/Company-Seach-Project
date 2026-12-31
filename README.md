@@ -17,3 +17,6 @@ The dataset lives at `data/companies.csv` and is imported directly via Vite's `?
 ## Status
 
 Project foundation only. Application features and tests are ready to be implemented.
+
+## Live Link
+https://company-seach-project-d1wfau671-abc-5d9f.vercel.app/
